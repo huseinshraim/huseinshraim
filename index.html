@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="حسين شريم — متخصص في التكنولوجيا والتصميم الرقمي والذكاء الاصطناعي. معرض أعمال وخبرات مهنية.">
+  <title>حسين شريم — التصميم، التقنية والذكاء الاصطناعي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#101113;--panel:#17191c;--panel2:#1d2024;--text:#f4f1ea;--muted:#a8a69f;--gold:#c9a66b;--line:rgba(255,255,255,.1);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(16,17,19,.84);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:Manrope,sans-serif;font-size:17px;font-weight:800;letter-spacing:.04em;direction:ltr}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:27px;color:#c9c6bf;font-size:13px}.navlinks a:hover{color:var(--gold)}
+    .nav-cta{border:1px solid rgba(201,166,107,.55);padding:8px 17px;border-radius:3px;color:var(--gold);font-size:13px}
+    .hero{padding:108px 0 92px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(201,166,107,.13);border-radius:50%;left:-230px;top:-100px;box-shadow:0 0 0 55px rgba(201,166,107,.025),0 0 0 110px rgba(201,166,107,.018)}
+    .eyebrow{color:var(--gold);font-family:Manrope,sans-serif;letter-spacing:.18em;font-size:11px;text-transform:uppercase;direction:ltr;text-align:right}
+    h1{font-size:clamp(42px,7vw,78px);line-height:1.2;margin:18px 0 16px;font-weight:600;letter-spacing:-.04em}
+    h1 em{font-style:normal;color:var(--gold)}
+    .intro{max-width:720px;color:#c1beb7;font-size:18px;line-height:2;margin:0}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 23px;border:1px solid var(--gold);background:var(--gold);color:#151515;font-weight:600;border-radius:3px;font-size:14px;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#dfbd83}.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);max-width:650px;margin-top:64px;border-top:1px solid var(--line);padding-top:25px;gap:20px}
+    .metric strong{display:block;font:700 28px Manrope,sans-serif;color:var(--gold);direction:ltr;text-align:right}.metric span{font-size:12px;color:var(--muted)}
+    section{padding:84px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:34px}
+    .kicker{font:600 11px Manrope,sans-serif;letter-spacing:.16em;color:var(--gold);direction:ltr}
+    h2{font-size:clamp(28px,4vw,42px);font-weight:500;margin:7px 0 0;line-height:1.35}
+    .section-note{max-width:420px;color:var(--muted);font-size:14px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start}
+    .about-copy{font-size:16px;color:#c7c4bd;line-height:2.1;margin:0}
+    .quote{border-right:2px solid var(--gold);padding:12px 22px;color:var(--text);font-size:19px;margin-top:30px}
+    .info-card{background:linear-gradient(145deg,#1d2024,#151719);border:1px solid var(--line);padding:27px}
+    .info-card h3{font-size:17px;font-weight:500;margin:0 0 20px}.credential{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px}
+    .credential b{font-size:14px;font-weight:500}.credential small{color:var(--muted);font-size:12px;white-space:nowrap}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 13px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:13px;color:#d8d4cb;border-radius:2px}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .work-card{min-height:230px;background:linear-gradient(135deg,#202328,#151719);border:1px solid var(--line);padding:27px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:.25s}
+    .work-card:before{content:"";position:absolute;width:210px;height:210px;border:1px solid rgba(201,166,107,.15);border-radius:50%;left:-80px;top:-80px;transition:.3s}
+    .work-card:hover{border-color:rgba(201,166,107,.6);transform:translateY(-3px)}.work-card:hover:before{transform:scale(1.2)}
+    .work-type{font:600 10px Manrope,sans-serif;color:var(--gold);letter-spacing:.16em;direction:ltr;text-align:right}
+    .work-card h3{font-size:25px;font-weight:500;margin:24px 0 5px}.work-card p{font-size:13px;color:var(--muted);margin:0;max-width:390px}
+    .work-link{display:flex;justify-content:space-between;align-items:center;margin-top:25px;color:var(--gold);font-size:13px}.arrow{font-size:20px}
+    .skills-layout{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{padding:22px;border:1px solid var(--line);background:var(--panel)}.skill-card h3{font-size:16px;font-weight:500;margin:0 0 8px}.skill-card p{font-size:13px;color:var(--muted);margin:0}
+    .contact{background:linear-gradient(120deg,#1d2024,#141618);border:1px solid var(--line);padding:42px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact h2{font-size:30px}.contact p{color:var(--muted);margin:8px 0 0;font-size:14px}
+    footer{padding:28px 0;color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-name{font:700 13px Manrope,sans-serif;color:var(--text);direction:ltr}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding:76px 0 65px}.intro{font-size:16px}.metrics{margin-top:42px}.about-grid{grid-template-columns:1fr;gap:25px}.portfolio-grid,.skills-layout{grid-template-columns:1fr}.section-head{display:block}.section-note{margin-top:12px}.contact{display:block;padding:28px}.contact .btn{margin-top:22px}.footer-row{display:block}.footer-row>*{margin:6px 0}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="#home">HUSEIN<span>.</span>SHRAIM</a>
+        <div class="navlinks">
+          <a href="#about">نبذة عني</a><a href="#portfolio">معرض الأعمال</a><a href="#expertise">التخصصات</a><a href="#contact">تواصل</a>
+        </div>
+        <a class="nav-cta" href="#portfolio">استكشف أعمالي ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" style="border:0">
+      <div class="wrap">
+        <div class="eyebrow">CREATIVE MIND · TECHNICAL THINKING</div>
+        <h1>أحوّل الأفكار إلى<br><em>تجارب رقمية مؤثرة.</em></h1>
+        <p class="intro">أنا حسين شريم، متخصص في التكنولوجيا والتصميم الرقمي والذكاء الاصطناعي. أجمع بين أكثر من 7 سنوات من الخبرة في التصميم الجرافيكي وخلفية أكاديمية وتقنية لصناعة حلول إبداعية تجمع الجمال بالوظيفة.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#portfolio">شاهد معرض الأعمال</a>
+          <a class="btn ghost" href="#contact">تواصل معي</a>
+        </div>
+        <div class="metrics">
+          <div class="metric"><strong>7+</strong><span>سنوات خبرة في التصميم</span></div>
+          <div class="metric"><strong>3</strong><span>مؤهلات أكاديمية وتخصصية رئيسية</span></div>
+          <div class="metric"><strong>360°</strong><span>رؤية تجمع الإبداع والتقنية</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">01 / ABOUT</div><h2>نبذة عني</h2></div><p class="section-note">خلفية متعددة التخصصات تساعدني على رؤية المشروع من الفكرة الأولى وحتى التجربة النهائية.</p></div>
+        <div class="about-grid">
+          <div>
+            <p class="about-copy">متخصص متعدد المهارات، يجمع بين المعرفة الأكاديمية في تكنولوجيا المعلومات، والخبرة العملية في التصميم والإبداع الرقمي، والمعرفة المتخصصة في هندسة الذكاء الاصطناعي وتطوير الحلول التقنية. أمتلك خبرة مهنية تزيد عن 7 سنوات في مجال التصميم الجرافيكي، عملت خلالها على تطوير هويات بصرية متكاملة، وتصميم المواد التسويقية والإعلانية، وواجهات وتجارب المستخدم، وإنتاج المحتوى المرئي والموشن جرافيك.</p>
+            <p class="about-copy">أؤمن بأن التميز المهني يتحقق من خلال الجمع بين الإبداع والمعرفة التقنية، وتحويل الأفكار إلى حلول عملية ذات أثر ملموس. وأسعى إلى المساهمة في تطوير المشاريع وتحقيق أهداف المؤسسات من خلال الجودة، وتحمل المسؤولية، والعمل بروح الفريق، والتطوير المستمر.</p>
+            <div class="quote">«الإبداع ليس مجرد شكل جميل؛ بل فكرة واضحة وتجربة تصنع فرقًا.»</div>
+          </div>
+          <aside class="info-card">
+            <h3>المؤهلات الأكاديمية والتخصصية</h3>
+            <div class="credential"><b>بكالوريوس تكنولوجيا المعلومات التطبيقية</b><small>جامعة الأقصى · فلسطين</small></div>
+            <div class="credential"><b>دبلوم هندسة الذكاء الاصطناعي</b><small>Google</small></div>
+            <div class="credential"><b>دبلوم تصميم واجهات المستخدم</b><small>Google</small></div>
+            <div class="credential"><b>شهادات ودورات تخصصية</b><small>AI · Design · Tech</small></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">02 / SELECTED WORK</div><h2>معرض الأعمال</h2></div><p class="section-note">مجموعة مختارة من منصات ونماذج الأعمال. اضغط على أي قسم لاستعراض المشاريع.</p></div>
+        <div class="portfolio-grid">
+          <a class="work-card" href="https://www.behance.net/huseinshraim" target="_blank" rel="noopener">
+            <div><div class="work-type">GRAPHIC DESIGN · BRANDING</div><h3>التصميم والهويات البصرية</h3><p>مشاريع التصميم الجرافيكي، بناء الهوية البصرية، والمواد الإبداعية.</p></div>
+            <div class="work-link"><span>استعرض المشاريع على Behance</span><span class="arrow">↗</span></div>
+          </a>
+          <a class="work-card" href="https://mostaql.com/u/HusainShraim/portfolio" target="_blank" rel="noopener">
+            <div><div class="work-type">FREELANCE PROJECTS</div><h3>المشاريع المستقلة</h3><p>نماذج من المشاريع والخدمات والأعمال المنفذة عبر منصة مستقل.</p></div>
+            <div class="work-link"><span>استعرض معرض مستقل</span><span class="arrow">↗</span></div>
+          </a>
+          <a class="work-card" href="https://drive.google.com/drive/folders/1FtadT45lsevjgOb_YNAx_pIJ5FTCMy5u?usp=drive_link" target="_blank" rel="noopener">
+            <div><div class="work-type">VIDEO EDITING</div><h3>المونتاج وتحرير الفيديو</h3><p>نماذج من أعمال تحرير الفيديو والإنتاج المرئي.</p></div>
+            <div class="work-link"><span>شاهد نماذج المونتاج</span><span class="arrow">↗</span></div>
+          </a>
+          <a class="work-card" href="https://drive.google.com/drive/folders/1J4X51J2Z-qhnMr4SZATrm9K3R72BHsYG?usp=drive_link" target="_blank" rel="noopener">
+            <div><div class="work-type">MOTION GRAPHICS</div><h3>الموشن جرافيك</h3><p>نماذج من أعمال التحريك البصري والرسوم المتحركة.</p></div>
+            <div class="work-link"><span>شاهد نماذج الموشن</span><span class="arrow">↗</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">03 / EXPERTISE</div><h2>مجالات الخبرة</h2></div><p class="section-note">مزيج من المهارات الإبداعية والتقنية، مع قابلية للتعلم والتطوير المستمر.</p></div>
+        <div class="skills-layout">
+          <div class="skill-card"><h3>التصميم والإبداع</h3><p>Graphic Design · Branding · Visual Identity · Social Media Design</p></div>
+          <div class="skill-card"><h3>التصميم الرقمي</h3><p>UI/UX Design · User Interfaces · Digital Experiences</p></div>
+          <div class="skill-card"><h3>الإنتاج المرئي</h3><p>Motion Graphics · Video Editing · Visual Storytelling</p></div>
+          <div class="skill-card"><h3>البرمجة والتطوير</h3><p>Web Development · Programming · APIs</p></div>
+          <div class="skill-card"><h3>الذكاء الاصطناعي</h3><p>AI Engineering · AI Tools · Intelligent Solutions</p></div>
+          <div class="skill-card"><h3>التفكير والتنفيذ</h3><p>Creative Problem Solving · Teamwork · Continuous Learning</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="kicker">04 / LET'S CONNECT</div><h2>لنعمل على فكرة تستحق أن تُرى.</h2><p>منفتح على فرص التعاون والمشاريع الإبداعية والتقنية.</p></div>
+          <a class="btn" href="mailto:">تواصل معي عبر البريد ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span class="footer-name">HUSEIN SHRAIM</span><span>التصميم · التكنولوجيا · الذكاء الاصطناعي</span><span>© <span id="year"></span> جميع الحقوق محفوظة</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
